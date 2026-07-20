@@ -5,8 +5,8 @@
 	const stack = [
 		{ cat: 'lang', items: ['Go', 'SQL', 'Bash', 'a little Rust'] },
 		{ cat: 'infra', items: ['Postgres', 'Redis', 'Kafka', 'Docker'] },
-		{ cat: 'cloud', items: ['AWS', 'Cloudflare', 'Hetzner', 'Fly.io'] },
-		{ cat: 'tools', items: ['Neovim', 'tmux', 'lazygit', 'k9s'] }
+		{ cat: 'cloud', items: ['AWS', 'GCP', 'Cloudflare', 'Hetzner'] },
+		{ cat: 'tools', items: ['Neovim', 'tmux', 'lazygit'] }
 	];
 
 	const highlights = [
@@ -21,10 +21,10 @@
 	];
 
 	const now = [
-		['# reading', 'Designing Data-Intensive Applications'],
-		['# learning', 'Rust, slowly. For the brain.'],
-		['# building', 'A tiny htmx admin panel for myself'],
-		['# listening', 'C418 · aphex twin · late-night lofi']
+		['# reading', 'Zero 2 Production In Rust'],
+		['# learning', 'Rust, Go, Infrascturcture, Database.'],
+		['# building', 'Financial apps @ SayaKaya'],
+		['# listening', 'Hipdut', 'DJ Breakbeat']
 	];
 </script>
 
