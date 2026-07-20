@@ -24,7 +24,7 @@
 		['# reading', 'Zero 2 Production In Rust'],
 		['# learning', 'Rust, Go, Infrascturcture, Database.'],
 		['# building', 'Financial apps @ SayaKaya'],
-		['# listening', 'Hipdut', 'DJ Breakbeat']
+		['# listening', 'Hipdut, DJ Breakbeat']
 	];
 </script>
 
