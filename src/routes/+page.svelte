@@ -42,7 +42,7 @@
 	</p>
 
 	<div class="mt-6 flex flex-wrap gap-2.5">
-		<button class="btn btn-primary">$ cat résumé.pdf</button>
+		<!-- <button class="btn btn-primary">$ cat résumé.pdf</button> -->
 		<!-- <button class="btn">$ ssh into mailbox</button> -->
 		<a class="btn btn-ghost" href="https://github.com/faizauthar12">github/faizauthar12</a>
 	</div>
